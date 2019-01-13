@@ -1,4 +1,4 @@
-# A set of links to resources are found here
+This page contains links to useful resources.
 *Please note that these lists are in no way exhaustive and are meant to provide a foundation from which to discover the massive amount of material out there and to do so in a digestible and manageable way. Keep checking back here as this is a fluid list and will evolve over time. 
 
 Happy exploring!
