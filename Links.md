@@ -5,6 +5,8 @@ Happy exploring!
 
 ## General
 - [Apache Software Foundation](https://www.apache.org/)
+- [FigShare's 'The State of Open Data'](https://figshare.com/articles/The_State_of_Open_Data_Report_2018/7195058)
+- [Data Science Weekly](https://www.datascienceweekly.org/)
 
 ### Tutorials
 #### Online courses
@@ -23,6 +25,7 @@ Happy exploring!
 
 ### Compilations of resources:
 - [A *fantastic* set of links and resources](https://sites.google.com/view/heliodata/resources?authuser=0) is available on the HelioAnalytics website operated by Barbara Thompson and colleagues at the NASA Goddard Space Flight Center
+- [Top Data Science Resources](https://www.ngdata.com/top-data-science-resources/)
 
 ### Heliophysics/Space Weather-specific
 
