@@ -1,15 +1,59 @@
 # A set of links to resources are found here
+*Please note that these lists are in no way exhaustive and are meant to provide a foundation from which to discover the massive amount of material out there and to do so in a digestible and manageable way. Keep checking back here as this is a fluid list and will evolve over time. 
+
+Happy exploring!
 
 ## General
-### Blogs
+- [Apache Software Foundation](https://www.apache.org/)
 
 ### Tutorials
+#### Online courses
+- [Learning From Data (Introductory Machine Learning) - California Institute of Technology](https://www.edx.org/course/learning-data-introductory-machine-caltechx-cs1156x-0)
+- [CS109 Data Science - Harvard](http://cs109.github.io/2014/)
+- [Computational Probability and Inference - Massachusetts Institute of Technology](https://www.edx.org/course/computational-probability-inference-mitx-6-008-1x)
+- [Data Science - Johns Hopkins](https://www.coursera.org/specializations/jhu-data-science)
+- [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning/home/info)
+
+#### Elements to look for in online courses
+- Focuses on practical skills. Those that are perhaps most wide-reaching include [Python](https://www.python.org/) and [R](https://www.r-project.org/) programming, [Jupyter Notebooks](https://jupyter.org/), [scikit-learn](https://scikit-learn.org/stable/), [TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/), [pandas](https://pandas.pydata.org/), [xarray](http://xarray.pydata.org/en/stable/)
+- Provides quick, quality, and consistent feedback
+- Is free or inexpensive
+- Is project-oriented
+- Contains an excellent social interaction component
 
 ### Compilations of resources:
 - [A *fantastic* set of links and resources](https://sites.google.com/view/heliodata/resources?authuser=0) is available on the HelioAnalytics website operated by Barbara Thompson and colleagues at the NASA Goddard Space Flight Center
 
-## Heliophysics-specific
-### Blogs
+### Heliophysics/Space Weather-specific
 
-### Tutorials
+
+### Blogs
+- Data Science Central](https://www.datasciencecentral.com/)
+- [Data Science on Reddit](https://www.reddit.com/r/datascience/)
+- [No Free Hunch (a Kaggle blog)](http://blog.kaggle.com/)
+- What's the Big Data?](https://whatsthebigdata.com/)
+- [Information Is Beautiful](https://informationisbeautiful.net/)
+- [Kdnuggets](https://www.kdnuggets.com)
+     - Also see [their list of best blogs and websites for data scientists](https://www.kdnuggets.com/websites/blogs.html)
+
+### Podcasts
+- [Data Skeptic](https://dataskeptic.com/)
+- [Data Stories](http://datastori.es/)
+- [The O'Reilly Data Show](https://www.oreilly.com/topics/oreilly-data-show-podcast)
+- [Talking Machines](http://www.thetalkingmachines.com/)
+- [Data Camp](https://www.datacamp.com/community/podcast)
+- [Future Tense](https://www.abc.net.au/radionational/programs/futuretense/)
+- [Microsoft Research](https://www.microsoft.com/en-us/research/blog/category/podcast/)
+- [Voices from DARPA](https://www.darpa.mil/about-us/podcast)
+- [Berkeley School of Information](https://www.ischool.berkeley.edu/podcast)
+
+### Ways to become active (i.e., the best way to learn)
+- Start working on open source projects
+- Compete in a Kaggle competition
+- Join or start a [Meetup](https://www.meetup.com/) and attend or host a [Hackathon](https://en.wikipedia.org/wiki/Hackathon)
+- Collaborate with a data scientist (e.g., find one at your university or work)
+- Reach out to a potential mentor
+- Take an online course
+- Explore your passions in a data-driven manner
+
 
