@@ -14,7 +14,7 @@ Happy exploring!
 - [Python Data Science Handbook](http://shop.oreilly.com/product/0636920034919.do)
 - [Introduction to Machine Learning with Python](http://shop.oreilly.com/product/0636920030515.do)
 - [Computer Age Statistical Inference](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
-- [Machine Learning- Tom Mitchell](http://www.cs.cmu.edu/afs/cs.cmu.edu/user/mitchell/ftp/mlbook.html)
+- [Machine Learning - Tom Mitchell](http://www.cs.cmu.edu/afs/cs.cmu.edu/user/mitchell/ftp/mlbook.html)
 
 ### Tutorials
 #### Online courses
