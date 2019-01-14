@@ -3,10 +3,18 @@ This page contains links to useful resources.
 
 Happy exploring!
 
-## General
+### General
 - [Apache Software Foundation](https://www.apache.org/)
 - [FigShare's 'The State of Open Data'](https://figshare.com/articles/The_State_of_Open_Data_Report_2018/7195058)
 - [Data Science Weekly](https://www.datascienceweekly.org/)
+
+### Books
+- [The Elements of Statistical Learning](https://www.springer.com/gp/book/9780387848570)
+- [Data Science From Scratch](http://shop.oreilly.com/product/0636920033400.do)
+- [Python Data Science Handbook](http://shop.oreilly.com/product/0636920034919.do)
+- [Introduction to Machine Learning with Python](http://shop.oreilly.com/product/0636920030515.do)
+- [Computer Age Statistical Inference](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
+- [Machine Learning- Tom Mitchell](http://www.cs.cmu.edu/afs/cs.cmu.edu/user/mitchell/ftp/mlbook.html)
 
 ### Tutorials
 #### Online courses
