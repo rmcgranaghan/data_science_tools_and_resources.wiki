@@ -15,6 +15,13 @@ Happy exploring!
 - [Introduction to Machine Learning with Python](http://shop.oreilly.com/product/0636920030515.do)
 - [Computer Age Statistical Inference](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
 - [Machine Learning - Tom Mitchell](http://www.cs.cmu.edu/afs/cs.cmu.edu/user/mitchell/ftp/mlbook.html)
+- [Think like a data scientist: Tackle the data science process step-by-step](https://www.manning.com/books/think-like-a-data-scientist)
+- [Developing Analytical talent: Becoming a data scientist](https://www.wiley.com/en-us/Developing+Analytic+Talent%3A+Becoming+a+Data+Scientist-p-9781118810088)
+- [An introduction to statistical learning with applications in R](https://www.amazon.com/Introduction-Statistical-Learning-Applications-Statistics/dp/1461471370)
+- [A simple introduction to Data Science: Book 2](https://www.amazon.com/Simple-Introduction-Data-Science-Street-ebook/dp/B00VTW4RPM) 
+- [Networking for Big Data](https://www.crcpress.com/Networking-for-Big-Data/Yu-Lin-Misic-Shen/p/book/9781482263497)
+- [Python for data analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793)
+- [Big Data Management for Dummies, 2nd Informatica Special Edition](https://www.informatica.com/lp/big-data-management-for-dummies_3070.html)
 
 ### Tutorials
 #### Online courses
