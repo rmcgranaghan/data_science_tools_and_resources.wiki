@@ -31,6 +31,7 @@ Happy exploring!
 - [International Journal of Data Science and Analytics](http://link.springer.com/journal/41060)
 - [Journal of Big Data](https://journalofbigdata.springeropen.com/)
 - [Sigkdd Explorations](http://www.kdd.org/explorations)
+- [Institute of Electrical and Electronics Engineers Big Data](https://bigdata.ieee.org/)
 - [ACM Knowledge Discovery from Data](https://tkdd.acm.org/)
 - [ACM Transactions on Data Science](https://tds.acm.org/)
 
