@@ -7,6 +7,7 @@ Happy exploring!
 - [Apache Software Foundation](https://www.apache.org/)
 - [FigShare's 'The State of Open Data'](https://figshare.com/articles/The_State_of_Open_Data_Report_2018/7195058)
 - [Data Science Weekly](https://www.datascienceweekly.org/)
+- [Association for Computing Machinery (ACM)](https://www.acm.org/)
 
 ### Books
 - [The Elements of Statistical Learning](https://www.springer.com/gp/book/9780387848570)
@@ -22,6 +23,16 @@ Happy exploring!
 - [Networking for Big Data](https://www.crcpress.com/Networking-for-Big-Data/Yu-Lin-Misic-Shen/p/book/9781482263497)
 - [Python for data analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793)
 - [Big Data Management for Dummies, 2nd Informatica Special Edition](https://www.informatica.com/lp/big-data-management-for-dummies_3070.html)
+
+### Academic Journals
+- [Artificial Intelligence](https://www.journals.elsevier.com/artificial-intelligence/)
+- [Big Data](https://home.liebertpub.com/publications/big-data/611/overview)
+- [Big Data Research](https://www.journals.elsevier.com/big-data-research/)
+- [International Journal of Data Science and Analytics](http://link.springer.com/journal/41060)
+- [Journal of Big Data](https://journalofbigdata.springeropen.com/)
+- [Sigkdd Explorations](http://www.kdd.org/explorations)
+- [ACM Knowledge Discovery from Data](https://tkdd.acm.org/)
+- [ACM Transactions on Data Science](https://tds.acm.org/)
 
 ### Tutorials
 #### Online courses
