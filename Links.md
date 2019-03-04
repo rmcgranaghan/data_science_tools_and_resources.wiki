@@ -75,12 +75,19 @@ Happy exploring!
 - [Berkeley School of Information](https://www.ischool.berkeley.edu/podcast)
 
 ### Ways to become active (i.e., the best way to learn)
-- Start working on open source projects
+- Start working on open source projects (see links below)
 - Compete in a Kaggle competition
 - Join or start a [Meetup](https://www.meetup.com/) and attend or host a [Hackathon](https://en.wikipedia.org/wiki/Hackathon)
 - Collaborate with a data scientist (e.g., find one at your university or work)
 - Reach out to a potential mentor
 - Take an online course
 - Explore your passions in a data-driven manner
+
+### Open source projects and links
+- [Apache Software Foundation](https://www.apache.org): Mission is to provide software for the public good
+- [papers with code](https://paperswithcode.com): Mission is to create a free and open resource with Machine Learning papers, code and evaluation tables
+- [Python Scikit-Learn](https://github.com/scikit-learn/scikit-learn/blob/master/CONTRIBUTING.md): Mission is to provide free and open machine learning library in the Python programming language
+- [Go](https://github.com/datasciencemasters/go): Mission is to provide an open-source curriculum for learning Data Science. Foundational in both theory and technologies, the OSDSM breaks down the core competencies necessary to making use of data. 
+
 
 
