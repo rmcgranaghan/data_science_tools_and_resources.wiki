@@ -43,6 +43,7 @@ Happy exploring!
 - [Computational Probability and Inference - Massachusetts Institute of Technology](https://www.edx.org/course/computational-probability-inference-mitx-6-008-1x)
 - [Data Science - Johns Hopkins](https://www.coursera.org/specializations/jhu-data-science)
 - [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning/home/info)
+- [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
 
 #### Elements to look for in online courses
 - Focuses on practical skills. Those that are perhaps most wide-reaching include [Python](https://www.python.org/) and [R](https://www.r-project.org/) programming, [Jupyter Notebooks](https://jupyter.org/), [scikit-learn](https://scikit-learn.org/stable/), [TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/), [pandas](https://pandas.pydata.org/), [xarray](http://xarray.pydata.org/en/stable/)
