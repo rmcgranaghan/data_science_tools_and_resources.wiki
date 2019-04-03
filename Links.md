@@ -23,6 +23,7 @@ Happy exploring!
 - [Networking for Big Data](https://www.crcpress.com/Networking-for-Big-Data/Yu-Lin-Misic-Shen/p/book/9781482263497)
 - [Python for data analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793)
 - [Big Data Management for Dummies, 2nd Informatica Special Edition](https://www.informatica.com/lp/big-data-management-for-dummies_3070.html)
+- [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
 
 ### Academic Journals
 - [Artificial Intelligence](https://www.journals.elsevier.com/artificial-intelligence/)
