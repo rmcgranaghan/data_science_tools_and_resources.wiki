@@ -8,6 +8,8 @@ Happy exploring!
 - [FigShare's 'The State of Open Data'](https://figshare.com/articles/The_State_of_Open_Data_Report_2018/7195058)
 - [Data Science Weekly](https://www.datascienceweekly.org/)
 - [Association for Computing Machinery (ACM)](https://www.acm.org/)
+- [The Python Graph Gallery](https://python-graph-gallery.com)
+   - In general, graph galleries can be very helpful to learn about data visualization techniques, quickly create new visualizations, and improve you understanding of the data
 
 ### Books
 - [The Elements of Statistical Learning](https://www.springer.com/gp/book/9780387848570)
@@ -44,11 +46,14 @@ Happy exploring!
 - [Data Science - Johns Hopkins](https://www.coursera.org/specializations/jhu-data-science)
 - [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning/home/info)
 - [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
+- [How to Process, Analyze and Visualize Data](https://ocw.mit.edu/resources/res-6-009-how-to-process-analyze-and-visualize-data-january-iap-2012/)
+- [Data Visualization with Python](https://www.coursera.org/learn/python-for-data-visualization)
+- [Lynda tutorials](https://www.lynda.com/) -- this is an _excellent_ resource, though requires a membership
 
 #### Elements to look for in online courses
 - Focuses on practical skills. Those that are perhaps most wide-reaching include [Python](https://www.python.org/) and [R](https://www.r-project.org/) programming, [Jupyter Notebooks](https://jupyter.org/), [scikit-learn](https://scikit-learn.org/stable/), [TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/), [pandas](https://pandas.pydata.org/), [xarray](http://xarray.pydata.org/en/stable/)
 - Provides quick, quality, and consistent feedback
-- Is free or inexpensive
+- Is free or inexpensive (paying for a course that is worthwhile is a good way to get yourself to commit to it!)
 - Is project-oriented
 - Contains an excellent social interaction component
 
