@@ -26,6 +26,7 @@ Happy exploring!
 - [Python for data analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793)
 - [Big Data Management for Dummies, 2nd Informatica Special Edition](https://www.informatica.com/lp/big-data-management-for-dummies_3070.html)
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
+- [Deep Learning Cookbook: Practical recipes to get started quickly](http://shop.oreilly.com/product/0636920097471.do)
 
 ### Academic Journals
 - [Artificial Intelligence](https://www.journals.elsevier.com/artificial-intelligence/)
