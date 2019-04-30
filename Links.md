@@ -58,6 +58,11 @@ Happy exploring!
 - Is project-oriented
 - Contains an excellent social interaction component
 
+#### Other tutorial and learning resources
+- [Software Carpentry](https://software-carpentry.org/)
+- [eScience Institute Tutorials (University of Washington)](https://github.com/uwescience/eScience_tutorials)
+
+
 ### Compilations of resources:
 - [A *fantastic* set of links and resources](https://sites.google.com/view/heliodata/resources?authuser=0) is available on the HelioAnalytics website operated by Barbara Thompson and colleagues at the NASA Goddard Space Flight Center
 - [Top Data Science Resources](https://www.ngdata.com/top-data-science-resources/)
