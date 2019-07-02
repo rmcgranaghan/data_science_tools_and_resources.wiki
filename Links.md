@@ -102,5 +102,13 @@ Happy exploring!
 - [Python Scikit-Learn](https://github.com/scikit-learn/scikit-learn/blob/master/CONTRIBUTING.md): Mission is to provide free and open machine learning library in the Python programming language
 - [Go](https://github.com/datasciencemasters/go): Mission is to provide an open-source curriculum for learning Data Science. Foundational in both theory and technologies, the OSDSM breaks down the core competencies necessary to making use of data. 
 
+### Specific topics
+
+## Explainable Artificial Intelligence (XAI)
+- [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
+- [The Ethics and Governance of AI (an MIT Media Lab Course)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
+
+
+
 
 
