@@ -104,7 +104,7 @@ Happy exploring!
 
 ### Specific topics
 
-## Explainable Artificial Intelligence (XAI)
+#### Explainable Artificial Intelligence (XAI)
 - [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
 - [The Ethics and Governance of AI (an MIT Media Lab Course)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
 
