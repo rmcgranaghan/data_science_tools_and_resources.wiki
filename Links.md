@@ -50,6 +50,7 @@ Happy exploring!
 - [How to Process, Analyze and Visualize Data](https://ocw.mit.edu/resources/res-6-009-how-to-process-analyze-and-visualize-data-january-iap-2012/)
 - [Data Visualization with Python](https://www.coursera.org/learn/python-for-data-visualization)
 - [Lynda tutorials](https://www.lynda.com/) -- this is an _excellent_ resource, though requires a membership
+- [Earth Data Science](https://www.earthdatascience.org/) -- contains open tutorials and course materials covering topics including data integration, GIS and data intensive science (>250 Earth data science lessons)
 
 #### Elements to look for in online courses
 - Focuses on practical skills. Those that are perhaps most wide-reaching include [Python](https://www.python.org/) and [R](https://www.r-project.org/) programming, [Jupyter Notebooks](https://jupyter.org/), [scikit-learn](https://scikit-learn.org/stable/), [TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/), [pandas](https://pandas.pydata.org/), [xarray](http://xarray.pydata.org/en/stable/)
