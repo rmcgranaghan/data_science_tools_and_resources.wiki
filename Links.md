@@ -63,8 +63,18 @@ Happy exploring!
 - [Software Carpentry](https://software-carpentry.org/)
 - [eScience Institute Tutorials (University of Washington)](https://github.com/uwescience/eScience_tutorials)
 
+### Data Visualization resources
+- [Book: The Visual Display of Quantitative Information by Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi)
+- [Book: Storytelling with data by Cole Nussbaumer Knaflic](http://www.storytellingwithdata.com/book)
+- [Book: The Functional Art: An Introduction to Information Graphics and Visualization by Alberto Cairo](http://www.thefunctionalart.com/)
+- [Article: "A tour through the visualization zoo" by Heer et al.](https://www.edwardtufte.com/tufte/books_vdqi)
+- [Tool: Tableau](https://www.tableau.com/)
+- [Tool: Plotly](https://plot.ly/)
+- [Tool: Paraview](https://www.paraview.org/)
+- [Tool: Bokeh](https://bokeh.pydata.org/en/latest/)
 
-### Compilations of resources:
+
+### Compilations of resources
 - [A *fantastic* set of links and resources](https://sites.google.com/view/heliodata/resources?authuser=0) is available on the HelioAnalytics website operated by Barbara Thompson and colleagues at the NASA Goddard Space Flight Center
 - [Top Data Science Resources](https://www.ngdata.com/top-data-science-resources/)
 
