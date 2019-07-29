@@ -97,6 +97,8 @@ Happy exploring!
 - [Microsoft Research](https://www.microsoft.com/en-us/research/blog/category/podcast/)
 - [Voices from DARPA](https://www.darpa.mil/about-us/podcast)
 - [Berkeley School of Information](https://www.ischool.berkeley.edu/podcast)
+- [Grey Mirror Podcast](https://dci.mit.edu/greymirrorpodcast)
+- [Artificial Intelligence Podcast with Lex Fridman](https://lexfridman.com/ai/)
 
 ### Ways to become active (i.e., the best way to learn)
 - Start working on open source projects (see links below)
