@@ -72,6 +72,8 @@ Happy exploring!
 - [Tool: Plotly](https://plot.ly/)
 - [Tool: Paraview](https://www.paraview.org/)
 - [Tool: Bokeh](https://bokeh.pydata.org/en/latest/)
+- [Tool: Holoviz](http://holoviz.org/)
+
 
 
 ### Compilations of resources
@@ -121,6 +123,8 @@ Happy exploring!
 - [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
 - [The Ethics and Governance of AI (an MIT Media Lab Course)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
 
+#### AI and ML applied to science
+- [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
 
 
 
