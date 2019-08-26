@@ -4,8 +4,8 @@ The **Characteristics** of a home run are:
 - They are extensible and have been extended
     - Create open data/software/hardware 
 - They create a new community that is sustained beyond project lifetime
-- Advances the state-of-the-art
-- Pushes the limit of the intersection of physics and machine learning
+- They advance the state-of-the-art
+- They push the limit of the intersection of physics/prior understanding and machine learning
 
 
 
