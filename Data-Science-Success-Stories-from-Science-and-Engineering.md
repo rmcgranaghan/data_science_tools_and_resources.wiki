@@ -1,3 +1,5 @@
+# Data Science Success Stories from Science and Engineering
+
 _This page contains a running list of 'home runs' (i.e., examples of success stories) in which data science has been applied in the sciences and engineering. If you would like to contribute examples to this page, send me a request to be a collaborator! These home runs are particularly effective in helping change the culture and increase the adoption of these important methods._
 
 The **Characteristics** of a home run are:
@@ -10,7 +12,7 @@ The **Characteristics** of a home run are:
 
 
 
-**In the near-Earth space environment**
+## In the near-Earth space environment
 - Prediction of ionospheric scintillation
     - [McGranaghan et al., [2018]](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2018SW002018): data wrangled large volume of ionospheric scintillation observations, aligned with solar wind and geomagnetic activity data to develop a predictive algorithm that advanced the state-of-the-art (measured by evaluative metric that can serve as a foundation on which future efforts can build)
     - Two consecutive [NASA Frontier Development Laboratory](https://frontierdevelopmentlab.org/) teams have advanced this research
@@ -19,14 +21,14 @@ The **Characteristics** of a home run are:
 - [Magnetospheric multiscale mission (MMS)](https://mms.gsfc.nasa.gov/) instrument completion
 - [Aurorasaurus](http://www.aurorasaurus.org/)
 
-**Heliophysics and Planetary Science**
+## Heliophysics and Planetary Science
 - Mars dust devil identification (see slide 32 [here](http://www.astro.caltech.edu/ai19/talks/Doyle.pdf))
 - [Helioviewer.org](https://helioviewer.org/)
 
-**Earth Science**
+## Earth Science
 - [OceanWorks](https://www.frontiersin.org/articles/10.3389/fmars.2019.00354/full)
 
-**Instrumentation and Engineering**
+## Instrumentation and Engineering
 - [Autonomous Sciencecraft Experiment](https://ase.jpl.nasa.gov/)
 - [Volcano Sensorweb](https://sensorweb.jpl.nasa.gov/)
 - [Multi-Rover Integrated Science Understanding System](https://ai.jpl.nasa.gov/)
