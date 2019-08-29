@@ -18,6 +18,8 @@ The **Characteristics** of a home run are:
     - Two consecutive [NASA Frontier Development Laboratory](https://frontierdevelopmentlab.org/) teams have advanced this research
         - [Team #1](https://en.calameo.com/read/0055032800c3044d85ac3): Neural Networks + incorporation of ground-based magnetometer measurements
         - [Team #2](https://frontierdevelopmentlab.org/2019-gnss): Advanced convolutional neural networks + incorporation of auroral imagery data
+- [SunPy](https://docs.sunpy.org/en/stable/)
+- [The Magnetospheric State Query System](https://msqs.gsfc.nasa.gov/)
 - [Magnetospheric multiscale mission (MMS)](https://mms.gsfc.nasa.gov/) instrument completion
 - [Aurorasaurus](http://www.aurorasaurus.org/)
 
