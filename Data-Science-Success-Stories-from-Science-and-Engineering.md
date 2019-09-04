@@ -28,6 +28,8 @@ The **Characteristics** of a home run are:
 - [Helioviewer.org](https://helioviewer.org/)
 
 ## Earth Science
+- [Advanced Information Systems Technology (AIST) Program](https://esto.nasa.gov/info_technologies_aist.html)
+    - Contains strong data science and machine learning use cases, individuals and communities leading the way, and new ideas ([2016 funded AIST programs](https://esto.nasa.gov/files/solicitations/AIST_16/ROSES2016_AIST_A41_awards.html) and [details of the projects and individuals from the Earth Science Technology Office Portfolio](http://www.estotechnology.us/techportfolio/index.cfm?event=ehGeneral.index))
 - [OceanWorks](https://www.frontiersin.org/articles/10.3389/fmars.2019.00354/full)
 
 ## Instrumentation and Engineering
