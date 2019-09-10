@@ -18,8 +18,12 @@ The **Characteristics** of a home run are:
     - Two consecutive [NASA Frontier Development Laboratory](https://frontierdevelopmentlab.org/) teams have advanced this research
         - [Team #1](https://en.calameo.com/read/0055032800c3044d85ac3): Neural Networks + incorporation of ground-based magnetometer measurements
         - [Team #2](https://frontierdevelopmentlab.org/2019-gnss): Advanced convolutional neural networks + incorporation of auroral imagery data
-- [SunPy](https://docs.sunpy.org/en/stable/)
 - [The Magnetospheric State Query System](https://msqs.gsfc.nasa.gov/)
+    - Relevant reference: [Fung and Shao; 2008](https://www.ann-geophys.net/26/639/2008/angeo-26-639-2008.pdf)
+    - 30 years of solar wind and geomagnetic activity data used to show that magnetospheric state can be specified by a state vector
+    - Work can be used and extended by the community by creating a digital resource (i.e., The Magnetospheric State Query System) based on the results and that provides access to the wealth of data used for the project
+    - Magnetospheric state is critical to Heliophysics understanding and is a prerequisite to detailed specification of the near Earth space environment
+- [SunPy](https://docs.sunpy.org/en/stable/)
 - [Magnetospheric multiscale mission (MMS)](https://mms.gsfc.nasa.gov/) instrument completion
 - [Aurorasaurus](http://www.aurorasaurus.org/)
 
