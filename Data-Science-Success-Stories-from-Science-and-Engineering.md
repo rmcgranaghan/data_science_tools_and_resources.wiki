@@ -9,6 +9,8 @@ The **Characteristics** of a home run are:
 - They advance the state-of-the-art
 - They push the limit of the intersection of physics/prior understanding and machine learning
 
+_What this page is NOT: a list of references to published papers. All home runs need speak to how they address the criteria above._
+
 
 
 
