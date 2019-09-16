@@ -4,7 +4,7 @@ _This page contains a running list of 'home runs' (i.e., examples of success sto
 
 The **Characteristics** of a home run are:
 - They are extensible and have been extended
-    - Create open data/software/hardware 
+    - Create open data/software/hardware that are _usable_
 - They create a new community that is sustained beyond project lifetime
 - They advance the state-of-the-art
 - They push the limit of the intersection of physics/prior understanding and machine learning
