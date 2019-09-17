@@ -1,6 +1,6 @@
 # Data Science Success Stories from Science and Engineering
 
-_This page contains a running list of 'home runs' (i.e., examples of success stories) in which data science has been applied in the sciences and engineering. If you would like to contribute examples to this page, send me a request to be a collaborator! These home runs are particularly effective in helping change the culture and increase the adoption of these important methods._
+_This page contains a running list of 'home runs' (i.e., examples of success stories) in which data science has been applied in the sciences and engineering (and knowledge/progress was created that would not have been possible without data science). If you would like to contribute examples to this page, send me a request to be a collaborator! These home runs are particularly effective in helping change the culture and increase the adoption of these important methods. This is meant to be a resource for everyone to utilize to better communicate and creat change._
 
 The **Characteristics** of a home run are:
 - They are extensible and have been extended
