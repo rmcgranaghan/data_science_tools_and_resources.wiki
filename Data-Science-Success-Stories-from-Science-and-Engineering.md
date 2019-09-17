@@ -37,6 +37,10 @@ _What this page is NOT: a list of references to published papers. All home runs 
 - [Advanced Information Systems Technology (AIST) Program](https://esto.nasa.gov/info_technologies_aist.html)
     - Contains strong data science and machine learning use cases, individuals and communities leading the way, and new ideas ([2016 funded AIST programs](https://esto.nasa.gov/files/solicitations/AIST_16/ROSES2016_AIST_A41_awards.html) and [details of the projects and individuals from the Earth Science Technology Office Portfolio](http://www.estotechnology.us/techportfolio/index.cfm?event=ehGeneral.index))
 - [OceanWorks](https://www.frontiersin.org/articles/10.3389/fmars.2019.00354/full)
+- [PanGEO](http://pangeo.io/)
+    - As described on their [homepage](http://pangeo.io/) "Pangeo is first and foremost a community of people working collaboratively to develop software and infrastructure to enable Big Data geoscience research...includ(-ing) interconnected software package and deployments of this software in cloud and high-performance-computing environments. Such a deployment is sometimes referred to as a Pangeo Environment."
+    - See the most recent commentary on Pangeo and Jupyter by Lindsey Heagy and Fernando Pérez at [Project Jupyter Blog](https://blog.jupyter.org/jupyter-meets-the-earth-1b0eb33c83f?gi=2f90babeaf0)
+
 
 ## Instrumentation and Engineering
 - [Autonomous Sciencecraft Experiment](https://ase.jpl.nasa.gov/)
