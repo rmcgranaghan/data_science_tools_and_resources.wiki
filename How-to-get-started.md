@@ -5,3 +5,5 @@ This page is for people who are beginning to learn data science and machine lear
 - Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
  Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
 - Lots of links and resources (online books, tutorials) at https://sites.google.com/view/helioanalytics/resources
+- [Statistics & Visualization in Python for Climate / Space](https://github.com/astro-abby/data_vis_statistics_geosciences). Contains upper level course labs from U. Michigan to learn basics of Python data analysis and visualization skillsets. Assumption for course students is to start with little to no programming experience. 
+- [CS 229 at Stanford](http://cs229.stanford.edu/) course materials for Computer Science 229 Machine Learning at Stanford, solid introduction to basic core concepts on common algorithms. 
