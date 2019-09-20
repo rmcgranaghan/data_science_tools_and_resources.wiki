@@ -9,6 +9,7 @@ For contributors: any data set added must include a good description and how the
 - [''A Machine-learning Data Set Prepared from the NASA Solar Dynamics Observatory Mission''](https://iopscience.iop.org/article/10.3847/1538-4365/ab1005) by Galvez et al., downsampled and resynchronized for the three SDO instruments: AIA images, HMI images and longitudinal magnetic field maps, and EVE irradiance spectra.  Links to repository at bottom of page.
 - [''Multivariate Time Series Dataset for Space Weather Data Analytics''](http://dmlab.cs.gsu.edu/?page_id=706) from the Data Mining Lab at Georgia State University.  Multivariate time series (MVTS) data extracted from SDO/HMI solar photospheric vector magnetograms and SDO/AIA images sampled at six minutes for nine wavelength channels.
 - Although not technically a curated database, the Virtual Space Physics Observatory keeps a list of online catalogs that are a useful resource for identifying key intervals and events. Go to https://vspo.gsfc.nasa.gov/ and in the form under ''Element Restriction'' choose ''Catalogs'' as a Resource Type.
+- K. D. Leka's curated set of emerging active regions (need to add)
 - Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
  Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
 
