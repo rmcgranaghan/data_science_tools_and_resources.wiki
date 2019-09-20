@@ -8,6 +8,6 @@ This page is for people who are beginning to learn data science and machine lear
 - [Statistics & Visualization in Python for Climate / Space](https://github.com/astro-abby/data_vis_statistics_geosciences). Contains upper level course labs from U. Michigan to learn basics of Python data analysis and visualization skillsets. Assumption for course students is to start with little to no programming experience. 
 - [CS 229 at Stanford](http://cs229.stanford.edu/) course materials for Computer Science 229 Machine Learning at Stanford, solid introduction to basic core concepts on common algorithms. 
 
- - Future additions
+## Future additions
 - Separate based on type of resource (online course, book, tutorial, blog/discussion)
 - Different instructions based on the goals of the learner? For example, some may want more fundamental principles and theory, some may want to know how to design code, while others may plunge in with demos and tutorials.
