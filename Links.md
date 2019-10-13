@@ -62,6 +62,7 @@ Happy exploring!
 #### Other tutorial and learning resources
 - [Software Carpentry](https://software-carpentry.org/)
 - [eScience Institute Tutorials (University of Washington)](https://github.com/uwescience/eScience_tutorials)
+- [Peter Norvig's `Pytudes' github resource - Python programs to practice or demonstrate skills](https://github.com/norvig/pytudes)
 
 ### Data Visualization resources
 - [Book: The Visual Display of Quantitative Information by Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi)
