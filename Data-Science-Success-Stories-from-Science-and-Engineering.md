@@ -20,6 +20,11 @@ _What this page is NOT: a list of references to published papers. All home runs 
     - Two consecutive [NASA Frontier Development Laboratory](https://frontierdevelopmentlab.org/) teams have advanced this research
         - [Team #1](https://en.calameo.com/read/0055032800c3044d85ac3): Neural Networks + incorporation of ground-based magnetometer measurements
         - [Team #2](https://frontierdevelopmentlab.org/2019-gnss): Advanced convolutional neural networks + incorporation of auroral imagery data
+- [Defense Meteorological Satellite Program Magnetometer (SSM) instrument, data products, discovery, and open source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618807/)
+    - Relevant reference: [Kilcommons et al.; 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618807/)
+    - Method to reprocess DMSP SSM data with greater accuracy, curated into usable database with `added-value' products, and from which frontier scientific discovery is demonstrated
+    - Work can be used and extended by the community by contributing all data products to the [NASA CDAWeb Virtual Observatory](https://cdaweb.gsfc.nasa.gov/istp_public/) and making the [source code completely open](https://github.com/lkilcommons/ssmtools)
+    - The data products now available are essential to organize space weather activity and are often needed in all studies, but seldom available prior to this work without considerable effort.
 - [The Magnetospheric State Query System](https://msqs.gsfc.nasa.gov/)
     - Relevant reference: [Fung and Shao; 2008](https://www.ann-geophys.net/26/639/2008/angeo-26-639-2008.pdf)
     - 30 years of solar wind and geomagnetic activity data used to show that magnetospheric state can be specified by a state vector
