@@ -16,7 +16,7 @@ For contributors: any data set added must include a good description and how the
 
 #### Further guidance on how to make a data set accessible and usable
 
-Curated data sets minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
+Curated "AI-ready" data sets minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
 
 Data curation involves several steps. First, the data are fetched from public repositories, calibrated, metadata are appended to be consistent with common formats, and any other supplemental information is applied to make the data usable.  However, data curation for ML requires additional steps: resampling, interpolating, and patching missing or spurious results so it is regularly sampled across temporal and spatial dimensions. Further still, metadata are used to coalign and cross-calibrate the measurements (temporally, spatially, spectrally) to ensure that each point has the optimal correspondence within the data set. The curated data and metadata must then be made available in a way that is easy to read and understand.
 
