@@ -123,8 +123,8 @@ Happy exploring!
 
 #### Explainable Artificial Intelligence (XAI)
 - [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
-- [The Ethics and Governance of AI (an MIT Media Lab Course)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
-- [Interpretability and Explainability in Machine Learning *Harvard University*](https://interpretable-ml-class.github.io/)
+- [The Ethics and Governance of AI (*an MIT Media Lab Course*)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
+- [Interpretability and Explainability in Machine Learning (a *Harvard University* course)](https://interpretable-ml-class.github.io/)
 - [The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)
 
 #### AI and ML applied to science
