@@ -51,6 +51,7 @@ Happy exploring!
 - [Data Visualization with Python](https://www.coursera.org/learn/python-for-data-visualization)
 - [Lynda tutorials](https://www.lynda.com/) -- this is an _excellent_ resource, though requires a membership
 - [Earth Data Science](https://www.earthdatascience.org/) -- contains open tutorials and course materials covering topics including data integration, GIS and data intensive science (>250 Earth data science lessons)
+- [Interpretability and Explainability in Machine Learning *Harvard University*](https://interpretable-ml-class.github.io/)
 
 #### Elements to look for in online courses
 - Focuses on practical skills. Those that are perhaps most wide-reaching include [Python](https://www.python.org/) and [R](https://www.r-project.org/) programming, [Jupyter Notebooks](https://jupyter.org/), [scikit-learn](https://scikit-learn.org/stable/), [TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/), [pandas](https://pandas.pydata.org/), [xarray](http://xarray.pydata.org/en/stable/)
@@ -123,6 +124,8 @@ Happy exploring!
 #### Explainable Artificial Intelligence (XAI)
 - [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
 - [The Ethics and Governance of AI (an MIT Media Lab Course)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
+- [Interpretability and Explainability in Machine Learning *Harvard University*](https://interpretable-ml-class.github.io/)
+- [The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)
 
 #### AI and ML applied to science
 - [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
