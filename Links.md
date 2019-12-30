@@ -84,7 +84,7 @@ Happy exploring!
 - [Top Data Science Resources](https://www.ngdata.com/top-data-science-resources/)
 
 ### Blogs
-- Data Science Central](https://www.datasciencecentral.com/)
+- [Data Science Central](https://www.datasciencecentral.com/)
 - [Data Science on Reddit](https://www.reddit.com/r/datascience/)
 - [No Free Hunch (a Kaggle blog)](http://blog.kaggle.com/)
 - What's the Big Data?](https://whatsthebigdata.com/)
@@ -93,6 +93,8 @@ Happy exploring!
      - Also see [their list of best blogs and websites for data scientists](https://www.kdnuggets.com/websites/blogs.html)
 
 ### Podcasts
+- [Artificial Intelligence Podcast with Lex Fridman](https://lexfridman.com/ai/)
+- [Sean Carroll's Mindscape Podcast](https://www.preposterousuniverse.com/podcast/)
 - [Data Skeptic](https://dataskeptic.com/)
 - [Data Stories](http://datastori.es/)
 - [The O'Reilly Data Show](https://www.oreilly.com/topics/oreilly-data-show-podcast)
@@ -103,7 +105,6 @@ Happy exploring!
 - [Voices from DARPA](https://www.darpa.mil/about-us/podcast)
 - [Berkeley School of Information](https://www.ischool.berkeley.edu/podcast)
 - [Grey Mirror Podcast](https://dci.mit.edu/greymirrorpodcast)
-- [Artificial Intelligence Podcast with Lex Fridman](https://lexfridman.com/ai/)
 
 ### Ways to become active (i.e., the best way to learn)
 - Start working on open source projects (see links below)
