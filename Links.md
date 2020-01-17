@@ -133,6 +133,14 @@ Happy exploring!
 #### AI and ML applied to science
 - [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
 
+#### The social component of data science - becoming transdisciplinary
+- [Antidisiciplinary](https://joi.ito.com/weblog/2014/10/02/antidisciplinar.html)
+- [American Geophysical Union Town Hall meeting](https://github.com/rmcgranaghan/AGU2019/tree/master/Town%20Hall%20-%20Antidisciplinary:%20Science%20and%20Engineering%20in%20the%20Digital%20Age)
+- [International Bateson Institute](https://batesoninstitute.org/)
+    - [Warm Data Labs](https://batesoninstitute.org/warm-data/)
+- [Directory of behavioral teams](http://www.action-design.org/behavioral-teams-directory)
+
+
 
 
 
