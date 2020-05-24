@@ -88,7 +88,7 @@ Happy exploring!
 - [Data Science Central](https://www.datasciencecentral.com/)
 - [Data Science on Reddit](https://www.reddit.com/r/datascience/)
 - [No Free Hunch (a Kaggle blog)](http://blog.kaggle.com/)
-- What's the Big Data?](https://whatsthebigdata.com/)
+- [What's the Big Data?](https://whatsthebigdata.com/)
 - [Information Is Beautiful](https://informationisbeautiful.net/)
 - [Kdnuggets](https://www.kdnuggets.com)
      - Also see [their list of best blogs and websites for data scientists](https://www.kdnuggets.com/websites/blogs.html)
@@ -129,6 +129,11 @@ Happy exploring!
 - [The Ethics and Governance of AI (*an MIT Media Lab Course*)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
 - [Interpretability and Explainability in Machine Learning (a *Harvard University* course)](https://interpretable-ml-class.github.io/)
 - [The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)
+- [The AI Now Institute](https://ainowinstitute.org/) - an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence
+
+#### Frameworks for trustworthy, accountable, explainable systems (AI and other)
+- [Findability, Accessibility, Interoperability, and Reusability (FAIR) Principles](https://www.nature.com/articles/sdata201618)
+- A framework for model/system accountability: [Algorithmic Impact Assessments](https://ainowinstitute.org/aiareport2018.pdf)
 
 #### AI and ML applied to science
 - [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
