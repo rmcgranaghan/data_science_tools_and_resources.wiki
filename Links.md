@@ -145,6 +145,19 @@ Happy exploring!
     - [Warm Data Labs](https://batesoninstitute.org/warm-data/)
 - [Directory of behavioral teams](http://www.action-design.org/behavioral-teams-directory)
 
+#### Tools to improve virtual collaboration
+Post-it Note-like boards and resources:
+- [MilaNote](https://milanote.com/)
+- [Whimsical](https://whimsical.com/)
+- [Kumu](https://kumu.io/) - very useful for quickly building networks and knowledge graphs
+- [Miro](https://miro.com/) - LOVE this - easy and free; powerful for post-it notes board
+- [Mural](https://www.mural.co/) 
+- [Smartsheet](https://www.smartsheet.com/)
+- [Figma](https://www.figma.com/)
+- [Whova](whova.com)
+- [Padlet](https://padlet.com/) - collaborative Super-powered Sticky Notes with Drawing
+- [Google Jamboard](https://gsuite.google.com/products/jamboard/)
+- [Pinup](https://pinup.com)
 
 
 
