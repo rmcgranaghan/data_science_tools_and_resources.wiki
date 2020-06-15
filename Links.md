@@ -156,7 +156,6 @@ Post-it Note-like boards and resources:
 - [Figma](https://www.figma.com/)
 - [Whova](whova.com)
 - [Padlet](https://padlet.com/) - collaborative Super-powered Sticky Notes with Drawing
-- [Google Jamboard](https://gsuite.google.com/products/jamboard/)
 - [Pinup](https://pinup.com)
 
 Virtual Conference Tools
