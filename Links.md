@@ -159,6 +159,10 @@ Post-it Note-like boards and resources:
 - [Google Jamboard](https://gsuite.google.com/products/jamboard/)
 - [Pinup](https://pinup.com)
 
+Virtual Conference Tools
+- [Remo Conference](https://remo.co/conference/)
+- [Zoom](zoom.us/)
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/group-chat-software)
 
 
 
