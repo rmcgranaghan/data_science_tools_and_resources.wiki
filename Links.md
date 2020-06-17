@@ -28,6 +28,11 @@ Happy exploring!
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
 - [Deep Learning Cookbook: Practical recipes to get started quickly](http://shop.oreilly.com/product/0636920097471.do)
 - [Machine Learning with TensorFlow, Second Edition](https://www.manning.com/books/machine-learning-with-tensorflow-second-edition)
+- (for absolute beginners) [Model-Based Machine Learning](http://mbmlbook.com/), John Winn, Chris Bishop, et al. Bishop wrote the book on ML in the early 2000's (PRML); this is his latest book aimed at a non-expert audience, presented using a fun murder mystery narrative
+- (intro to deep learning) [Deep Learning](https://www.deeplearningbook.org/), Ian Goodfellow, Yoshua Bengio and Aaron Courville. Has become the standard book on DL, by one of the "godfathers" of the field (Bengio). Very pragmatic view (aimed towards DL engineers)
+- (intro to probabilistic ML) [Machine Learning: a Probabilistic Perspective](https://www.cs.ubc.ca/~murphyk/MLbook/), Kevin Murphy. Has come to replace PRML (the book on ML from the early 2000's). Murphy has been in the field forever.
+- (practical coding in DL) [Dive into Deep Learning](https://d2l.ai/), Zack Lipton, Alex Smola, et al. An interactive deep learning book with code, math, and discussions; Provides NumPy and PyTorch iPython tutorials. Smola has been in the field forever, Zack is well known in the field
+- (maths foundations for ML) [Mathematics for Machine Learning](https://mml-book.github.io/), Marc Deisenroth et al. Mathematical foundations needed to understand ML beyond just implementing stuff. Deisenroth has been around for quite some time as well (working mostly in MBRL actually)
 
 ### Academic Journals
 - [Artificial Intelligence](https://www.journals.elsevier.com/artificial-intelligence/)
