@@ -151,6 +151,9 @@ Happy exploring!
 - [Directory of behavioral teams](http://www.action-design.org/behavioral-teams-directory)
 
 #### Tools to improve virtual collaboration
+Compilations of resources:
+- [A fluid list from the NSF EarthCube community](https://bit.ly/ec-remote)
+
 Post-it Note-like boards and resources:
 - [MilaNote](https://milanote.com/)
 - [Whimsical](https://whimsical.com/)
@@ -162,11 +165,16 @@ Post-it Note-like boards and resources:
 - [Whova](whova.com)
 - [Padlet](https://padlet.com/) - collaborative Super-powered Sticky Notes with Drawing
 - [Pinup](https://pinup.com)
+- [Google Jamboard](https://jamboard.google.com/)
 
-Virtual Conference Tools
+Virtual Conference Tools:
 - [Remo Conference](https://remo.co/conference/)
+- [Jitsi](https://jitsi.org/) - free service
 - [Zoom](zoom.us/)
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/group-chat-software)
+
+General Interaction Tools:
+- [Slack](slack.com)
 
 
 
