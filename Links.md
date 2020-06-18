@@ -175,6 +175,8 @@ Virtual Conference Tools:
 
 General Interaction Tools:
 - [Slack](slack.com)
+- [QiqoChat](https://qiqochat.com/about) - Recommended by the Earth Science Information Partners group; a wrapper around Zoom (but other platforms are possible including Jitsi). Take virtual meetings to the next level and encourage engagement in a variety of ways, not just webinar-style watching
+
 
 
 
