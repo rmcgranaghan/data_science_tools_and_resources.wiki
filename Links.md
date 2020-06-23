@@ -82,6 +82,7 @@ Happy exploring!
 - [Tool: Paraview](https://www.paraview.org/)
 - [Tool: Bokeh](https://bokeh.pydata.org/en/latest/)
 - [Tool: Holoviz](http://holoviz.org/)
+- [Tool: Cinema Science](https://cinemascience.github.io/)
 
 
 
