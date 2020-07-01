@@ -29,4 +29,4 @@ A well curated data set provides supplemental information about the physics unde
 
 Finally, a well curated dataset also includes a description of the types of problems that can be addressed or approached with each given data set is really valuable. This encapsulates commonly known physics and data science pitfalls that can easily be avoided. For example, coronal holes appear well in EUV images but 94 angstrom images do not have enough signal to distinguish them regularly. Or in the case of data science, the irregular data dropouts in a time series may make fourier analysis unreliable, but is better suited to a lomb-scargle periodic analysis.
 
-* Note: Many are making a distinction between "curated" and "AI-ready," where AI-ready involves the extra step of ensuring compatibility with common machine learning platforms/libraries.
+* Note: Many make a distinction between "curated" and "AI-ready," where AI-ready involves the specific step of ensuring compatibility with common machine learning platforms/libraries. In this discussion, the two terms are used interchangeably, but in the future we may want to distinguish between the two  
