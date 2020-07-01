@@ -16,7 +16,7 @@ For contributors: any data set added must include a good description and how the
 
 #### Further guidance on how to make a data set accessible and usable
 
-Curated "AI-ready" data sets* minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
+Curated "AI-ready" data sets (see note below) minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
 
 Data curation involves several steps:
 - Data are retrieved from repository or archive
@@ -29,4 +29,4 @@ A well curated data set provides supplemental information about the physics unde
 
 Finally, a well curated dataset also includes a description of the types of problems that can be addressed or approached with each given data set is really valuable. This encapsulates commonly known physics and data science pitfalls that can easily be avoided. For example, coronal holes appear well in EUV images but 94 angstrom images do not have enough signal to distinguish them regularly. Or in the case of data science, the irregular data dropouts in a time series may make fourier analysis unreliable, but is better suited to a lomb-scargle periodic analysis.
 
-* Many are making a distinction between "curated" and "AI-ready," where AI-ready involves the extra step of ensuring compatibility with common machine learning platforms/libraries.
+* Note: Many are making a distinction between "curated" and "AI-ready," where AI-ready involves the extra step of ensuring compatibility with common machine learning platforms/libraries.
