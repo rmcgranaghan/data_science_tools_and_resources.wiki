@@ -6,7 +6,6 @@ This page provides links and resources for quick reference, including:
 ### Checklists
 - [Deep learning computational performance checklist](https://github.com/PracticalDL/Practical-Deep-Learning-Book/blob/master/code/chapter-6/Performance-Checklist.pdf)
 - [Machine Learning Code Completeness Checklist](https://medium.com/paperswithcode/ml-code-completeness-checklist-e9127b168501)
-- 
 
 
 ### Cheat Sheets
