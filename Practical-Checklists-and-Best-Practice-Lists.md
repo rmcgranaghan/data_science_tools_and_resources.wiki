@@ -1,7 +1,8 @@
 This page provides links and resources for quick reference, including: 
 1. Checklists (e.g., deep learning computational performance checklist)
-2. Best Practices
-3. Step-by-Step Guides
+2. Cheat Sheets
+3. Best Practices
+4. Step-by-Step Guides
 
 ### Checklists
 - [Deep learning computational performance checklist](https://github.com/PracticalDL/Practical-Deep-Learning-Book/blob/master/code/chapter-6/Performance-Checklist.pdf)
