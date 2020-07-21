@@ -13,8 +13,15 @@ For contributors: any data set added must include a good description and how the
 - Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
  Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
 
+### Resources
+-[The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: 
+* Spacecraft data from heliospheric missions
+* Space physics simulations
+* Advanced statistical tools
+* Machine Learning, Deep Learning algorithms, and applications
 
-#### Further guidance on how to make a data set accessible and usable
+
+#### Further guidance on how to make data accessible and machine-learning-usable
 
 Curated "AI-ready" data sets (see note below) minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
 
