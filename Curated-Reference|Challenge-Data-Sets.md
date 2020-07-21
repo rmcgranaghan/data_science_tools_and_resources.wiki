@@ -1,6 +1,4 @@
-This page holds information (including links and citations, if available) for curated space science data sets that can help reduce the barrier to entry for use of data science and machine learning tools for scientific discovery.  
-
-For contributors: any data set added must include a good description and how the data can be accessed. **More extensive guidance on 'curated data sets' is given below.'**
+This page holds information (including links and citations, if available) for curated and AI-ready space science data sets that can help reduce the barrier to entry for use of data science and machine learning tools for scientific discovery.  Please feel free to add data sets and resources to the lists.
 
 ### Data Sets
 - [Machine learning databases used for Journal of Geophysical Research: Space Physics manuscript: "New capabilities for prediction of high-latitude ionospheric scintillation: A novel approach with machine learning."](https://doi.org/10.6084/m9.figshare.6813131.v1)
@@ -21,11 +19,12 @@ For contributors: any data set added must include a good description and how the
 * Machine Learning, Deep Learning algorithms, and applications
 
 
-#### Further guidance on how to make data accessible and machine-learning-usable
+### What makes data "AI-ready"? 
 
-Curated "AI-ready" data sets (see note below) minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
+Curated "AI-ready" data sets (see note below) minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, many machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
 
 “AI-readiness” is the process by which “raw” data or data products are transformed into a “feature set” for use in AI/ML analysis. 
+
 The key is the (a) availability and (b) usability of (c) a [large] amount of (d) similarly processed data that can be (e) readily fed into analysis algorithms or tools.  Much of this is satisfied with standard science data archives and interfaces.  However, data curation for ML can require additional steps: resampling, interpolating, and patching missing or spurious results so it is regularly sampled across temporal and spatial dimensions. Further still, metadata are used to coalign and cross-calibrate the measurements (temporally, spatially, spectrally) to ensure that each point has the optimal correspondence within the data set. The curated data and metadata must then be made available in a way that is easy to read and understand.
 
 A dataset can be AI ready, or a user can make use of AI-ready preparation tools (e.g. [AIDApy](https://gitlab.com/aidaspace/aidapy))
