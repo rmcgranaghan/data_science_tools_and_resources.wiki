@@ -121,6 +121,7 @@ Happy exploring!
 - Reach out to a potential mentor
 - Take an online course
 - Explore your passions in a data-driven manner
+- ['Lurk'](https://en.wikipedia.org/wiki/Lurker) - join community email lists or forums to gain exposure to the language before contributing more actively
 
 ### Open source projects and links
 - [Apache Software Foundation](https://www.apache.org): Mission is to provide software for the public good
