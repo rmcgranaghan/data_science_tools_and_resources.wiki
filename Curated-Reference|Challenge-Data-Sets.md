@@ -1,22 +1,6 @@
-This page holds information (including links and citations, if available) for curated and AI-ready space science data sets that can help reduce the barrier to entry for use of data science and machine learning tools for scientific discovery.  Please feel free to add data sets and resources to the lists.
+This page holds information (including links and citations, if available) for curated and *AI-ready* space science data sets that can help reduce the barrier to entry for use of data science and machine learning tools for scientific discovery.  
 
-### Data Sets
-- [Machine learning databases used for Journal of Geophysical Research: Space Physics manuscript: "New capabilities for prediction of high-latitude ionospheric scintillation: A novel approach with machine learning."](https://doi.org/10.6084/m9.figshare.6813131.v1)
-    -  **Citation**: McGranaghan, Ryan et al.. “Machine Learning Databases Used for Journal of Geophysical Research: Space Physics Manuscript: "new Capabilities for Prediction of High-latitude Ionospheric Scintillation: A Novel Approach with Machine Learning."”. 17 July 2018. Web. 18 Sept. 2019. https://doi.org/10.6084/m9.figshare.6813131.v1
-    - These data are described by the Journal of Geophysical Research: Space Physics manuscript: "New capabilities for prediction of high-latitude ionospheric scintillation: A novel approach with machine learning." The file is organized as a comma separated values (.csv) file for ease of use with Python Pandas DataFrames. The data included are for observations from the Canadian High Arctic Ionospheric Network (CHAIN). CHAIN data are combined with solar and geomagnetic activity data to form a 'machine learning database' in which input 'features' are provided at a given time and attached to a 'label' that is the ionospheric phase scintillation at a future time (for prediction). The prediction lead time in these files is one hour. Full details of the input features and predictive task are provided in the paper. Data are provided in two separate files for the years 2015 and 2016. 
-- [''A Machine-learning Data Set Prepared from the NASA Solar Dynamics Observatory Mission''](https://iopscience.iop.org/article/10.3847/1538-4365/ab1005) by Galvez et al., downsampled and resynchronized for the three SDO instruments: AIA images, HMI images and longitudinal magnetic field maps, and EVE irradiance spectra.  Links to repository at bottom of page.
-- [''Multivariate Time Series Dataset for Space Weather Data Analytics''](http://dmlab.cs.gsu.edu/?page_id=706) from the Data Mining Lab at Georgia State University.  Multivariate time series (MVTS) data extracted from SDO/HMI solar photospheric vector magnetograms and SDO/AIA images sampled at six minutes for nine wavelength channels.
-- Although not technically a curated database, the Virtual Space Physics Observatory keeps a list of online catalogs that are a useful resource for identifying key intervals and events. Go to https://vspo.gsfc.nasa.gov/ and in the form under ''Element Restriction'' choose ''Catalogs'' as a Resource Type.
-- K. D. Leka's curated set of emerging active regions (need to add)
-- Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
- Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
-
-### Resources
--[The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: 
-* Spacecraft data from heliospheric missions
-* Space physics simulations
-* Advanced statistical tools
-* Machine Learning, Deep Learning algorithms, and applications
+We begin with a definition of `AI-ready' that has been revised and produced by the community. Below are data sets that have met these criteria. If you have an AI-ready dataset, open an issue in this repository, providing the requisite resources for your data set and we will evaluate and add the reference to those data here if it meets the criteria. 
 
 
 ### What makes data "AI-ready"? 
@@ -49,3 +33,29 @@ A well-prepared data set provides supplemental information about the physics und
 Finally, a well-prepared dataset also includes a description of the types of problems that can be addressed or approached with each given data set is really valuable. This encapsulates commonly known physics and data science pitfalls that can easily be avoided. For example, coronal holes appear well in EUV images but 94 angstrom images do not have enough signal to distinguish them regularly. Or in the case of data science, the irregular data dropouts in a time series may make fourier analysis unreliable, but is better suited to a lomb-scargle periodic analysis.
 
 * Note: Many make a distinction between "curated" and "AI-ready," where AI-ready involves the specific step of ensuring compatibility with common machine learning platforms/libraries. In this discussion, the two terms are used interchangeably, but in the future we may want to distinguish between the two  
+
+
+
+
+### Data Sets
+- [Machine learning databases used for Journal of Geophysical Research: Space Physics manuscript: "New capabilities for prediction of high-latitude ionospheric scintillation: A novel approach with machine learning."](https://doi.org/10.6084/m9.figshare.6813131.v1)
+    -  **Citation**: McGranaghan, Ryan et al.. “Machine Learning Databases Used for Journal of Geophysical Research: Space Physics Manuscript: "new Capabilities for Prediction of High-latitude Ionospheric Scintillation: A Novel Approach with Machine Learning."”. 17 July 2018. Web. 18 Sept. 2019. https://doi.org/10.6084/m9.figshare.6813131.v1
+    - These data are described by the Journal of Geophysical Research: Space Physics manuscript: "New capabilities for prediction of high-latitude ionospheric scintillation: A novel approach with machine learning." The file is organized as a comma separated values (.csv) file for ease of use with Python Pandas DataFrames. The data included are for observations from the Canadian High Arctic Ionospheric Network (CHAIN). CHAIN data are combined with solar and geomagnetic activity data to form a 'machine learning database' in which input 'features' are provided at a given time and attached to a 'label' that is the ionospheric phase scintillation at a future time (for prediction). The prediction lead time in these files is one hour. Full details of the input features and predictive task are provided in the paper. Data are provided in two separate files for the years 2015 and 2016. 
+- [''A Machine-learning Data Set Prepared from the NASA Solar Dynamics Observatory Mission''](https://iopscience.iop.org/article/10.3847/1538-4365/ab1005) by Galvez et al., downsampled and resynchronized for the three SDO instruments: AIA images, HMI images and longitudinal magnetic field maps, and EVE irradiance spectra.  Links to repository at bottom of page.
+- [''Multivariate Time Series Dataset for Space Weather Data Analytics''](http://dmlab.cs.gsu.edu/?page_id=706) from the Data Mining Lab at Georgia State University.  Multivariate time series (MVTS) data extracted from SDO/HMI solar photospheric vector magnetograms and SDO/AIA images sampled at six minutes for nine wavelength channels
+- Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
+ Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
+
+
+### (Unproven) Data Sets
+- K. D. Leka's curated set of emerging active regions (need to add)
+
+### Resources
+-[The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: 
+* Spacecraft data from heliospheric missions
+* Space physics simulations
+* Advanced statistical tools
+* Machine Learning, Deep Learning algorithms, and applications
+- Although not technically a curated database, the Virtual Space Physics Observatory keeps a list of online catalogs that are a useful resource for identifying key intervals and events. Go to https://vspo.gsfc.nasa.gov/ and in the form under ''Element Restriction'' choose ''Catalogs'' as a Resource Type.
+
+
