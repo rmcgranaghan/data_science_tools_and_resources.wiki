@@ -51,11 +51,8 @@ Finally, a well-prepared dataset also includes a description of the types of pro
 - K. D. Leka's curated set of emerging active regions (need to add)
 
 ### Resources
--[The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: 
-* Spacecraft data from heliospheric missions
-* Space physics simulations
-* Advanced statistical tools
-* Machine Learning, Deep Learning algorithms, and applications
+-[The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: Spacecraft data from heliospheric mission; Space physics simulations; Advanced statistical tools, Machine Learning, Deep Learning algorithms, and applications
+
 -Although not technically a curated database, the Virtual Space Physics Observatory keeps a list of online catalogs that are a useful resource for identifying key intervals and events. Go to https://vspo.gsfc.nasa.gov/ and in the form under ''Element Restriction'' choose ''Catalogs'' as a Resource Type.
 
 
