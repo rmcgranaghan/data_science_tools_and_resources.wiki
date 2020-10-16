@@ -46,6 +46,7 @@ _What this page is NOT: a list of references to published papers. All home runs 
     - As described on their [homepage](http://pangeo.io/) "Pangeo is first and foremost a community of people working collaboratively to develop software and infrastructure to enable Big Data geoscience research...includ(-ing) interconnected software package and deployments of this software in cloud and high-performance-computing environments. Such a deployment is sometimes referred to as a Pangeo Environment."
     - This group provides a useful set of [ML workflow examples](https://github.com/pangeo-data/ml-workflow-examples)
     - See a recent commentary on Pangeo and Jupyter by Lindsey Heagy and Fernando Pérez at [Project Jupyter Blog](https://blog.jupyter.org/jupyter-meets-the-earth-1b0eb33c83f?gi=2f90babeaf0)
+- [Awesome Earth AI](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence): A curated list of tutorials, notebooks, software, datasets, courses, books, video lectures and papers specifically for Artificial Intelligence (AI) use cases in Earth Science.
 
 
 ## Instrumentation and Engineering
