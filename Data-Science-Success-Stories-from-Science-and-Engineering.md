@@ -44,7 +44,8 @@ _What this page is NOT: a list of references to published papers. All home runs 
 - [OceanWorks](https://www.frontiersin.org/articles/10.3389/fmars.2019.00354/full)
 - [PanGEO](http://pangeo.io/)
     - As described on their [homepage](http://pangeo.io/) "Pangeo is first and foremost a community of people working collaboratively to develop software and infrastructure to enable Big Data geoscience research...includ(-ing) interconnected software package and deployments of this software in cloud and high-performance-computing environments. Such a deployment is sometimes referred to as a Pangeo Environment."
-    - See the most recent commentary on Pangeo and Jupyter by Lindsey Heagy and Fernando Pérez at [Project Jupyter Blog](https://blog.jupyter.org/jupyter-meets-the-earth-1b0eb33c83f?gi=2f90babeaf0)
+    - This group provides a useful set of [ML workflow examples](https://github.com/pangeo-data/ml-workflow-examples)
+    - See a recent commentary on Pangeo and Jupyter by Lindsey Heagy and Fernando Pérez at [Project Jupyter Blog](https://blog.jupyter.org/jupyter-meets-the-earth-1b0eb33c83f?gi=2f90babeaf0)
 
 
 ## Instrumentation and Engineering
