@@ -83,6 +83,7 @@ Happy exploring!
 - [Tool: Bokeh](https://bokeh.pydata.org/en/latest/)
 - [Tool: Holoviz](http://holoviz.org/)
 - [Tool: Cinema Science](https://cinemascience.github.io/)
+- [Interactive Course: Information Visualization (excellent resource with interactive Jupyter notebooks for each leasson)](https://infovis.fh-potsdam.de/tutorials/)
 
 
 
