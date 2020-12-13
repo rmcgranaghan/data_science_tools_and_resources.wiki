@@ -145,6 +145,8 @@ Happy exploring!
 
 #### AI and ML applied to science
 - [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
+- [SpaceML: Started in December 2020 as a machine learning toolbox and developer community building the next generation AI applications for space science and exploration](http://spaceml.org/)
+
 
 #### The social component of data science - becoming transdisciplinary
 - [Antidisiciplinary](https://joi.ito.com/weblog/2014/10/02/antidisciplinar.html)
