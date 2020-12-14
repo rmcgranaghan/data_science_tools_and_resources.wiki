@@ -173,6 +173,10 @@ Post-it Note-like boards and resources:
 - [Pinup](https://pinup.com)
 - [Google Jamboard](https://jamboard.google.com/)
 
+Polling resources: 
+- [Menti](https://www.menti.com)
+- [Sli.Do](https://www.sli.do/)
+
 Virtual Conference Tools:
 - [Remo Conference](https://remo.co/conference/)
 - [Jitsi](https://jitsi.org/) - free service
