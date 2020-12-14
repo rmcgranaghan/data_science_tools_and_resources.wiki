@@ -10,6 +10,7 @@ Happy exploring!
 - [Association for Computing Machinery (ACM)](https://www.acm.org/)
 - [The Python Graph Gallery](https://python-graph-gallery.com)
    - In general, graph galleries can be very helpful to learn about data visualization techniques, quickly create new visualizations, and improve you understanding of the data
+- [Open Scientist Handbook](https://openscientist.pubpub.org/pub/play/release/1) - a reference work you can use to become an open science change agent in your department, laboratory, college, learned society, or research agency
 
 ### Books
 - [The Elements of Statistical Learning](https://www.springer.com/gp/book/9780387848570)
