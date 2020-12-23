@@ -27,6 +27,7 @@ Optional (but often desirable) steps:
 - Usable code with commonly performed steps (query/sampling, data ingest, etc.). The target is to provide the steps that almost every user would have to develop on their own. 
 - Feature scaling optimized for learning (such as normalizing from 0 to 1 for scalars, -1 to 1 for vectors, logarithmic for multi-scale sensitivity)
 - A description of the types of physical processes that are well-sampled and therefore can be addressed or approached with each given data set
+- A structuring of the data such that it supports complex queries
 
 A well-prepared data set provides supplemental information about the physics underlying it so that the user is aware of what to expect in a typical sample. For example, to analyze heliophysics data it is necessary to understand that: “the solar wind is typically described as having four different conditions: slow solar wind, fast solar wind, compression regions, and ejecta. Nominal solar wind magnetic fields usually range between 0-10 nT and extreme events can be several times larger.” Or  “The sun rotates with an average period of 27 days and solar features often will last for months or years. Coronal holes tend to have an average value of 10 DN in 335 angstroms, while active regions can be as bright as 1000 DN in this line.  Coronal holes can last for many weeks, but flares are rapid, so this data set’s cadence of 5 minutes works well for coronal holes but is not ideal for flare studies.” This type of information helps bridge the gap between data scientists and heliophysicists.
 
