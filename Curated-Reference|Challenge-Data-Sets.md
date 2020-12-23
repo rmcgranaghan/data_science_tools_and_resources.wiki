@@ -54,6 +54,6 @@ Finally, a well-prepared dataset also includes a description of the types of pro
 ### Resources
 - [The Python package AIDApy](https://gitlab.com/aidaspace/aidapy) (Artificial Intelligence Data Analysis) centralizes and simplifies access to: Spacecraft data from heliospheric mission; Space physics simulations; Advanced statistical tools, Machine Learning, Deep Learning algorithms, and applications
 - Although not technically a curated database, the Virtual Space Physics Observatory keeps a list of online catalogs that are a useful resource for identifying key intervals and events. Go to https://vspo.gsfc.nasa.gov/ and in the form under ''Element Restriction'' choose ''Catalogs'' as a Resource Type.
--Blog post on ['analysis ready data'](https://medium.com/informatics-lab/analysis-ready-data-47f7e80cba42) (not strictly AI-ready)
+- Blog post on ['analysis ready data'](https://medium.com/informatics-lab/analysis-ready-data-47f7e80cba42) (not strictly AI-ready)
 
 
