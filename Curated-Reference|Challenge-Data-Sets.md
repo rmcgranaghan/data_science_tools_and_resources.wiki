@@ -46,6 +46,7 @@ Finally, a well-prepared dataset also includes a description of the types of pro
 - [''Multivariate Time Series Dataset for Space Weather Data Analytics''](http://dmlab.cs.gsu.edu/?page_id=706) from the Data Mining Lab at Georgia State University.  Multivariate time series (MVTS) data extracted from SDO/HMI solar photospheric vector magnetograms and SDO/AIA images sampled at six minutes for nine wavelength channels
 - Training and learning on a standardized data set is essential for the beginner! The [MNIST handwritten character dataset](https://en.wikipedia.org/wiki/MNIST_database) is very useful for building skills and intuition. 
  Try the exercises in this reference: https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d
+- Shneider et al. Multispectral SOHO Time Series Data Set for Machine Learning (in preparation, 2021) - has EIT, LASCO and MDI data from whole mission, compatible with Sunpy FIDO.
 
 
 ### (Unproven) Data Sets
