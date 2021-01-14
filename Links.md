@@ -174,6 +174,7 @@ Post-it Note-like boards and resources:
 - [Google Jamboard](https://jamboard.google.com/)
 
 Polling resources: 
+- [XLeap](https://www.xleap.net/) - excellent collective decision-making resource, but expensive
 - [Menti](https://www.menti.com)
 - [Sli.Do](https://www.sli.do/)
 
