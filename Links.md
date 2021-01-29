@@ -179,6 +179,7 @@ Polling resources:
 - [Sli.Do](https://www.sli.do/)
 
 Virtual Conference Tools:
+- [Wonder.me](https://www.wonder.me/)
 - [Remo Conference](https://remo.co/conference/)
 - [Jitsi](https://jitsi.org/) - free service
 - [Zoom](zoom.us/)
