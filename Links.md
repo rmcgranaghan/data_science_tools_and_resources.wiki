@@ -148,6 +148,9 @@ Happy exploring!
 - [Learn from a fantastic use case for ML and AI in the sciences: EarthML](http://earthml.pyviz.org/)
 - [SpaceML: Started in December 2020 as a machine learning toolbox and developer community building the next generation AI applications for space science and exploration](http://spaceml.org/)
 
+#### Scientific/research workflows
+- [ASSET (Accelerating Scientific workflowS using EarthCube Technologies)](https://www.asset-project.info/index.html)
+
 
 #### The social component of data science - becoming transdisciplinary
 - [Antidisiciplinary](https://joi.ito.com/weblog/2014/10/02/antidisciplinar.html)
