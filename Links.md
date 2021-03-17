@@ -46,6 +46,13 @@ Happy exploring!
 - [ACM Knowledge Discovery from Data](https://tkdd.acm.org/)
 - [ACM Transactions on Data Science](https://tds.acm.org/)
 
+### Learning Communities/Communities of Practice
+- [The NASA Center for HelioAnalytics](https://sites.google.com/view/heliodata/) (or contact Ryan McGranaghan) - building a Community of Practice around an informatics/data science approach to Heliophysics science
+- [The Earth Science Informatics Partners](https://www.esipfed.org/) - one of the foremost leaders in promoting the collection, stewardship and use of Earth science (and related) data, information and knowledge that is responsive to societal needs
+- [The AI Learning Salon](https://www.learningsalon.ai/) - a weekly forum to explore bridges and contentions in biological and artificial learning
+- [The Royal Institution](https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/videos) - youtube series covering a wide range of science topics, including data and intelligence
+
+
 ### Tutorials
 #### Online courses
 - [Learning From Data (Introductory Machine Learning) - California Institute of Technology](https://www.edx.org/course/learning-data-introductory-machine-caltechx-cs1156x-0)
