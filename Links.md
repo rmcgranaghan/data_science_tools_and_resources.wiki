@@ -199,6 +199,7 @@ General Interaction Tools:
 - [Slack](slack.com)
 - [Discord - place for teams to 'hang out' and work](https://discord.com/)
 - [QiqoChat](https://qiqochat.com/about) - Recommended by the Earth Science Information Partners group; a wrapper around Zoom (but other platforms are possible including Jitsi). Take virtual meetings to the next level and encourage engagement in a variety of ways, not just webinar-style watching
+- [Whereby](https://whereby.com) - like Zoom, but in many ways simpler, easier (no downloads or installs, same link each time); free for individual use
 
 
 
