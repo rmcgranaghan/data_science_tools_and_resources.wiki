@@ -25,7 +25,7 @@ AI-ready data preparation typically involves several steps:
 
 Optional (but often desirable) steps: 
 - Usable code with commonly performed steps (query/sampling, data ingest, etc.). The target is to provide the steps that almost every user would have to develop on their own. 
-- Feature scaling optimized for learning (such as normalizing from 0 to 1 for scalars, -1 to 1 for vectors, logarithmic for multi-scale sensitivity)
+- Feature scaling optimized for learning (such as normalization options like logarithmic for multi-scale sensitivity)
 - A description of the types of physical processes that are well-sampled and therefore can be addressed or approached with each given data set
 - A structuring of the data such that it supports complex queries
 
