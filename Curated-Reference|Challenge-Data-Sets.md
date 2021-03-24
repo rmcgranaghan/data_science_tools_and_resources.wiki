@@ -21,7 +21,7 @@ AI-ready data preparation typically involves several steps:
 - Data labels (such as features and event indicators), if relevant, are compatible with the feature set, i.e. Labels “Y” should have a format compatible for learning with feature set “X” as an input.
 - Metadata are appended to be consistent with common formats, ensure complementarity between the features, and any other supplemental information is applied to make the data usable.
 - Data release standards are satisfied, with “all clear” from the preparers of the dataset for general distribution and use. 
-- The data are then made available in a way that is easy to read into an AI algorithm (e.g. Keras, PyTorch)
+- The data are then made available in a format that is easy to read into an AI algorithm (e.g. Keras, PyTorch)
 
 Optional (but often desirable) steps: 
 - Usable code with commonly performed steps (query/sampling, data ingest, etc.). The target is to provide the steps that almost every user would have to develop on their own. 
