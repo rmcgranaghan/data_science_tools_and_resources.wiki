@@ -49,7 +49,7 @@ Finally, a well-prepared dataset allows a potential user to assess whether the d
 - Shneider et al. Multispectral SOHO Time Series Data Set for Machine Learning (in preparation, 2021) - has EIT, LASCO and MDI data from whole mission, compatible with Sunpy FIDO.
 
 
-### (Unproven) Data Sets
+### (Unproven thus far) Data Sets
 - K. D. Leka's curated set of emerging active regions (need to add)
 
 ### Resources
