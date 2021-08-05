@@ -190,12 +190,14 @@ Polling resources:
 
 Virtual Conference Tools:
 - [Wonder.me](https://www.wonder.me/)
+- [GatherTown](https://www.gather.town/)
 - [Remo Conference](https://remo.co/conference/)
 - [Jitsi](https://jitsi.org/) - free service
 - [Zoom](zoom.us/)
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/group-chat-software)
 
 General Interaction Tools:
+- [Github](https://github.com) - under-rated as a full-stack collaboration tool (even for writing papers and proposals, not just for software)
 - [Slack](slack.com)
 - [Discord - place for teams to 'hang out' and work](https://discord.com/)
 - [QiqoChat](https://qiqochat.com/about) - Recommended by the Earth Science Information Partners group; a wrapper around Zoom (but other platforms are possible including Jitsi). Take virtual meetings to the next level and encourage engagement in a variety of ways, not just webinar-style watching
