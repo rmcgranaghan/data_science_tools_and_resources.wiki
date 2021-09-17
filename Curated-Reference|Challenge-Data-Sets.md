@@ -7,11 +7,11 @@ We begin with a definition of `AI-ready' that has been revised and produced by t
 
 Curated "AI-ready" data sets (see note below) minimize duplication of effort between users and optimize the data for ingestion into an ML platform or a tool. Without careful, conscientious preparation by an expert, many machine learning projects are doomed to generate spurious results, and sideline users with having to learn bit-by-bit how to deal with every minor artefact or calibration offset.
 
-“AI-readiness” is the process by which “raw” data or data products are transformed into a “feature set” for use in AI/ML analysis. It transitions the data from the subject matter domain to statistical applicability.  
+“AI readiness” is the process by which “raw” data or data products are transformed into a “feature set” for use in AI/ML analysis. It transitions the data from the subject matter domain to statistical applicability.  
 
 The key is the (a) availability and (b) usability of (c) a [large] amount of (d) similarly processed data that can be (e) readily fed into analysis algorithms or tools.  Much of this is satisfied with standard science data archives and interfaces.  However, data curation for ML can require additional steps: resampling, interpolating, and patching missing or spurious results so it is regularly sampled across temporal and spatial dimensions. Further still, metadata are used to coalign, co-register and cross-calibrate the measurements (temporally, spatially, spectrally) to ensure that each point has the optimal correspondence within the data set. The curated data and metadata must then be made available in a way that is easy to read and understand.
 
-A dataset can be AI ready, or a user can make use of AI-ready preparation tools (e.g. [AIDApy](https://gitlab.com/aidaspace/aidapy))
+A dataset can be AI ready, or a user can make use of AI-ready preparation tools (e.g. [AIDApy](https://gitlab.com/aidaspace/aidapy)).  However, AI readiness is relative - a dataset that is suitable for one topic or use may not be suitable for another topic. Determining appropriateness is an important step of data preparation.   
 
 AI-ready data preparation typically involves several steps:
 
