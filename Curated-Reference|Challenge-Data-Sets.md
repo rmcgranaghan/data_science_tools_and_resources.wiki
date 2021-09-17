@@ -13,6 +13,8 @@ The key is the (a) availability and (b) usability of (c) a [large] amount of (d)
 
 A dataset can be AI ready, or a user can make use of AI-ready preparation tools (e.g. [AIDApy](https://gitlab.com/aidaspace/aidapy)).  However, AI readiness is relative - a dataset that is suitable for one topic or use may not be suitable for another topic. Determining appropriateness is an important step of data preparation.   
 
+#### Elements of an AI-ready dataset
+
 AI-ready data preparation typically involves several steps:
 
 - Data are [calibrated, promoted in level, standardized, etc.] so that values correspond well to the physical system being studied
