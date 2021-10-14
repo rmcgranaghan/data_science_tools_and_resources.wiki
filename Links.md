@@ -158,6 +158,9 @@ Happy exploring!
 #### Scientific/research workflows
 - [ASSET (Accelerating Scientific workflowS using EarthCube Technologies)](https://www.asset-project.info/index.html)
 
+#### Open Science
+- [NASA's  Transform to Open Science (TOPS)](https://github.com/nasa/Transform-to-Open-Science/blob/main/assets/resource_list.md) - excellent compilation of resources
+- [Santa Fe Institute's "Introduction to Open Science" course](https://www.complexityexplorer.org/courses/125-introduction-to-open-science) - the new language to understand open science principles and tools
 
 #### The social component of data science - becoming transdisciplinary
 - [Antidisiciplinary](https://joi.ito.com/weblog/2014/10/02/antidisciplinar.html)
