@@ -56,6 +56,7 @@ Happy exploring!
 ### Tutorials
 #### Online courses
 - [Learning From Data (Introductory Machine Learning) - California Institute of Technology](https://www.edx.org/course/learning-data-introductory-machine-caltechx-cs1156x-0)
+- [Santa Fe Institute's "Introduction to Open Science" course](https://www.complexityexplorer.org/courses/125-introduction-to-open-science) - the new language to understand open science principles and tools
 - [CS109 Data Science - Harvard](http://cs109.github.io/2014/)
 - [Computational Probability and Inference - Massachusetts Institute of Technology](https://www.edx.org/course/computational-probability-inference-mitx-6-008-1x)
 - [Data Science - Johns Hopkins](https://www.coursera.org/specializations/jhu-data-science)
