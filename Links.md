@@ -144,10 +144,12 @@ Happy exploring!
 
 #### Explainable Artificial Intelligence (XAI)
 - [DARPA XAI Program](https://www.darpa.mil/program/explainable-artificial-intelligence)
+    - [Here's a good overview of explainable AI methods](https://onlinelibrary.wiley.com/doi/full/10.1002/ail2.61) that performers in DARPA's XAI program explored. It's a good retrospective on the entire program. Excellent reference list
 - [The Ethics and Governance of AI (*an MIT Media Lab Course*)](https://www.media.mit.edu/courses/the-ethics-and-governance-of-artificial-intelligence/)
 - [Interpretability and Explainability in Machine Learning (a *Harvard University* course)](https://interpretable-ml-class.github.io/)
 - [The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)
 - [The AI Now Institute](https://ainowinstitute.org/) - an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence
+- (from Mark Wronkiewicz) This is an aging [blog post](https://ff06-2020.fastforwardlabs.com/), but it helped me quite a bit when I was trying to get up to speed. It’s high level with good breadth (explains why you should care, name drops many important methods, and gives frameworks for mentally organizing those different methods). It’d also be good for the reference list
 
 #### Frameworks for trustworthy, accountable, explainable systems (AI and other)
 - [Findability, Accessibility, Interoperability, and Reusability (FAIR) Principles](https://www.nature.com/articles/sdata201618)
